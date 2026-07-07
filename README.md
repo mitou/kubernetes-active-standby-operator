@@ -131,11 +131,6 @@ label through rolling updates via its terminating-active fast path).
   use your app's own coordination for that.
 - **One namespace per operator instance.**
 
-## Example
-
-See [`examples/mattermost/`](examples/mattermost/) for a complete configuration
-(deep ping, `database_status` body guard, `mm-role` label).
-
 ## Development
 
 ```sh
