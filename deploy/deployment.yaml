@@ -27,6 +27,11 @@ spec:
       serviceAccountName: active-standby-operator
       securityContext:
         runAsNonRoot: true
+        # The distroless nonroot image declares its user by name ("nonroot"),
+        # which kubelet cannot verify against runAsNonRoot. Pin the numeric UID
+        # (distroless nonroot == 65532) so the pod passes admission.
+        runAsUser: 65532
+        runAsGroup: 65532
       containers:
         - name: operator
           image: ghcr.io/mitou/kubernetes-active-standby-operator:latest

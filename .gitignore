@@ -1,3 +1,6 @@
 /operator
 /bin/
 /kubernetes-active-standby-operator
+
+# Serena MCP server project cache
+/.serena/
